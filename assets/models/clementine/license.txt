@@ -1,0 +1,10 @@
+Title: Clementine
+Creator: NASA 3D Resources
+Source: https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Clementine
+Usage basis: NASA media usage guidelines — https://www.nasa.gov/nasa-brand-center/images-and-media/
+Downloaded: 2026-09-12
+Original files: Clementine.glb; Clementine.png
+Modifications: renamed only
+GLB SHA-256: b9d7ed6d3da4c19cce5efcfe72ebf16dc51bcf2375312c76083977f1663cd300
+GLB bytes: 3025380
+Poster SHA-256: b0c4d25113160f1f735de0b95a65f2046b9e270f92be3a72a0772f358a3c51a0

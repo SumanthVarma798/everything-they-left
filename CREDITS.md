@@ -64,6 +64,9 @@ Clips play their first 5 s by default; add `audioStart: <seconds>` to a relive e
 | textures/moon_4k.jpg | Solar System Scope `8k_moon.jpg`, resized to 4096×2048 | CC BY 4.0 — "Textures © Solar System Scope (solarsystemscope.com)" |
 | textures/moon_2k.jpg | Solar System Scope `2k_moon.jpg` (from artemis3-dashboard), phone fallback | CC BY 4.0, as above |
 | textures/earth_day.jpg, stars_milky_way.jpg | Solar System Scope (from artemis3-dashboard) | CC BY 4.0, as above |
+| models/jupiter-c, mercury-redstone-3, mercury-atlas-6, saturn-v, space-shuttle, apollo-lm, clementine, lro | [NASA 3D Resources](https://github.com/nasa/NASA-3D-Resources); exact source and hashes in each folder | [NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/) |
+| models/raptor-3 | “SpaceX Starship Raptor 3 engine” by [VoitAa](https://sketchfab.com/VoitAa), optimized and converted to GLB; details in `license.txt` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| models/be-4 | “Blue Origin BE-4” by [MartianDays](https://sketchfab.com/MartianDays), optimized and converted to GLB; details in `license.txt` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 The NASA SVS CGI Moon Kit (LROC colour + LOLA elevation, svs.gsfc.nasa.gov/4720) is the better texture, but the server was unreachable on 2026-09-10. Try again Friday.
 
@@ -72,6 +75,7 @@ The NASA SVS CGI Moon Kit (LROC colour + LOLA elevation, svs.gsfc.nasa.gov/4720)
 |---|---|---|
 | data/missions.json | Wikipedia, "List of missions to the Moon" (sections 20th and 21st century), parsed 2026-09-10; outcomes normalised to success / partial / fail | CC BY-SA 4.0 — credit Wikipedia contributors |
 | vendor/three.module.min.js | three.js r170 | MIT |
+| vendor/three-addons/ | Three.js r170 GLTFLoader, DRACOLoader, OrbitControls, BufferGeometryUtils, and Draco decoder | MIT / Apache 2.0 (Draco) |
 | vendor/rough.js | rough.js 4.6.6, github.com/rough-stuff/rough | MIT |
 
 Fiction (v4): Bhoomi, Chandrika Devi and their family, Shackleton Outpost 7, the 2150 solar storm and the rescue. Every mission, object, date and number is real and sourced in content.js.

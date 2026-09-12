@@ -1,0 +1,10 @@
+Title: Space Shuttle (A)
+Creator: NASA 3D Resources
+Source: https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Space%20Shuttle%20(A)
+Usage basis: NASA media usage guidelines — https://www.nasa.gov/nasa-brand-center/images-and-media/
+Downloaded: 2026-09-12
+Original files: Space Shuttle (A).glb; Space Shuttle (A).png
+Modifications: renamed only
+GLB SHA-256: f5b079bce9c4e9012b8d3aaa4a1e30b1450dab2d17c134131d308693d3242253
+GLB bytes: 1194068
+Poster SHA-256: f37818b5c05c1e3cd19ba9e1952dd9caf2a0f6464615ea71c204ac7444080ac2

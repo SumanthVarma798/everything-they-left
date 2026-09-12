@@ -1,0 +1,11 @@
+Title: SpaceX Starship Raptor 3 engine
+Creator: VoitAa — https://sketchfab.com/VoitAa
+Source: https://sketchfab.com/3d-models/spacex-starship-raptor-3-engine-2d3918a9edcb4eedbf2d180391113e3a
+Licence: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+Downloaded from: https://github.com/SumanthVarma798/artemis3-dashboard/tree/main/web-sim/assets/models/raptor
+Downloaded: 2026-09-12
+Original files: scene.gltf (SHA-256 9e1029fdf4c9cec433b4b5410a8a825769b8c115fab2e0168bff38271cfbda5f); scene.bin (SHA-256 384baccc6e27ba9a745e31e1fdf44f6fe8c44a322b84e398f4a1fd6b6f9a2a32)
+Modifications: glTF Transform 4.5.0; deduplicate, flatten, join, weld, prune, sparse accessors, Draco geometry compression; converted multipart glTF to self-contained GLB. Source thumbnail converted from JPEG to WebP.
+Final GLB SHA-256: ea9fc2356e2d9b024f27d8aa17468c8927651ed43efbb2c42b84a6f22600db67
+Final GLB bytes: 417704
+Poster SHA-256: e482297faa67961a58042d54d9ad3de4af18cd51b57272e55187fd9ca46c3ef6

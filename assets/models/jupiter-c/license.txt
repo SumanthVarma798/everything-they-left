@@ -1,0 +1,10 @@
+Title: Explorer Jupiter-C Rocket
+Creator: NASA 3D Resources
+Source: https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Explorer%20Jupiter-C%20Rocket
+Usage basis: NASA media usage guidelines — https://www.nasa.gov/nasa-brand-center/images-and-media/
+Downloaded: 2026-09-12
+Original files: Explorer Jupiter-C Rocket.glb; Explorer Jupiter-C Rocket.png
+Modifications: renamed only
+GLB SHA-256: 6584639c0cdb982de8bfb24682c3f541789b73a396d11e95e564a78862393460
+GLB bytes: 149372
+Poster SHA-256: 8717f371d829b20fdf7611d3a6c23f668353903cb1138dba6928eb520b4d5b47

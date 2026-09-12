@@ -1,0 +1,10 @@
+Title: Lunar Reconnaissance Orbiter (A)
+Creator: NASA 3D Resources
+Source: https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Lunar%20Reconnaissance%20Orbiter%20(A)
+Usage basis: NASA media usage guidelines — https://www.nasa.gov/nasa-brand-center/images-and-media/
+Downloaded: 2026-09-12
+Original files: Lunar Reconnaissance Orbiter (A).glb; Lunar Reconnaissance Orbiter (A).png
+Modifications: renamed only
+GLB SHA-256: b9547bc7c8c37c44675a80c3c3e27b647a9ff1293cf40030ef36f806b9c616b1
+GLB bytes: 654500
+Poster SHA-256: c5e4d9d809541612d60ba107861ff36f4e5073860a3f3b8ed63aa817679de646

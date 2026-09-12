@@ -1,0 +1,10 @@
+Title: Saturn V
+Creator: NASA 3D Resources
+Source: https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Saturn%20V
+Usage basis: NASA media usage guidelines — https://www.nasa.gov/nasa-brand-center/images-and-media/
+Downloaded: 2026-09-12
+Original files: Saturn V.glb; Saturn V.png
+Modifications: renamed only
+GLB SHA-256: 6c44497bce54ee0b09d0edb8e33a6f484762a320dab1c54b383e434f5bba06b5
+GLB bytes: 927212
+Poster SHA-256: 51f19841da60565221ddbf205baeabab347f6511a62202351bb080f5ef47ff07

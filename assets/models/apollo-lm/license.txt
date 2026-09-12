@@ -1,0 +1,10 @@
+Title: Apollo Lunar Module
+Creator: NASA 3D Resources
+Source: https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Apollo%20Lunar%20Module
+Usage basis: NASA media usage guidelines — https://www.nasa.gov/nasa-brand-center/images-and-media/
+Downloaded: 2026-09-12
+Original files: Apollo Lunar Module.glb; Apollo Lunar Module.png
+Modifications: renamed only
+GLB SHA-256: 379101dfcee399267addf771709107c35e826b0b9e5233272f123e4c8a585c4e
+GLB bytes: 716840
+Poster SHA-256: ceaaee11e4f5475462257287e73f3dcd547e3eab87810e48ffe51a7c66dcaf1f

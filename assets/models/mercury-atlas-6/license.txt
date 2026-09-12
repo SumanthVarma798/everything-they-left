@@ -1,0 +1,10 @@
+Title: Atlas 6 (Friendship 7)
+Creator: NASA 3D Resources
+Source: https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Atlas%206%20(Friendship%207)
+Usage basis: NASA media usage guidelines — https://www.nasa.gov/nasa-brand-center/images-and-media/
+Downloaded: 2026-09-12
+Original files: Atlas 6 (Friendship 7).glb; Atlas 6 (Friendship 7).png
+Modifications: renamed only
+GLB SHA-256: d60d2e2818c2963adbdaa76eadd430f1a416829844772db48e959d045720d8c6
+GLB bytes: 1026724
+Poster SHA-256: 7b5b15e221f1c5f6a994dd3357f5979ca76524dbfb5e7f1cbf5950b42159c6d4

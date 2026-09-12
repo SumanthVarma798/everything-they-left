@@ -1,0 +1,11 @@
+Title: Blue Origin BE-4
+Creator: MartianDays — https://sketchfab.com/MartianDays
+Source: https://sketchfab.com/3d-models/blue-origin-be-4-9ddaccacc2fa4beaa4f2e576ca1e7b6e
+Licence: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+Downloaded from: https://github.com/SumanthVarma798/artemis3-dashboard/tree/main/web-sim/assets/models/be4
+Downloaded: 2026-09-12
+Original files: scene.gltf (SHA-256 7310a214cbb517b6025dd6c6993266aee48f74aca5823fd7170b6d795a6a4c2b); scene.bin (SHA-256 e4c02882d5d0600cfe112d8610364634bbe18cbb0af0c56d516ade8a40c282f6); texture hashes retained in the source repository.
+Modifications: glTF Transform 4.5.0; deduplicate, flatten, join, weld, simplify, prune, sparse accessors, textures resized to 1K and converted to WebP, Draco geometry compression; converted multipart glTF to self-contained GLB. Source thumbnail converted from JPEG to WebP.
+Final GLB SHA-256: 5db5f7106c7615f7191554535b647ea4ef382db6044139fb50ec9b9b14ac3a91
+Final GLB bytes: 166860
+Poster SHA-256: cfb24bf52e70cfa1942ec32a36b0b7c82bfd16f02345a1b5080069cd1e30b1ae

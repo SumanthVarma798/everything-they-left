@@ -1,0 +1,10 @@
+Title: Redstone 3 (Freedom 7)
+Creator: NASA 3D Resources
+Source: https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Redstone%203%20(Freedom%207)
+Usage basis: NASA media usage guidelines — https://www.nasa.gov/nasa-brand-center/images-and-media/
+Downloaded: 2026-09-12
+Original files: Redstone 3 (Freedom 7).glb; Redstone 3 (Freedom 7).png
+Modifications: renamed only
+GLB SHA-256: 1c6d1e6a26a3eefabd7158469240767ebcf4140ca8e1ee11f3092ae51f3ecc2d
+GLB bytes: 1028400
+Poster SHA-256: 577356b65f6cf662fb9011e0eb6f7677d7fb74ee1c6d988dbf18474bf9cf3ad6
