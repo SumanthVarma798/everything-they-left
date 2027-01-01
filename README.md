@@ -8,11 +8,17 @@ no framework, no build step. Every historical fact is real and sourced; Bhoomi, 
 
 ## Run it
 ```bash
-python3 -m http.server 8765
+python3 -m http.server 8765 --bind 127.0.0.1
 ```
 - `http://localhost:8765/prototypes.html`: every working piece (3D stage, notebook, salvage map, all 6 chapter interactions)
 - `http://localhost:8765/story.html`: the whole story, rendered from `content.js`
-- `http://localhost:8765/index.html`: the game (built on the day, see below)
+- `http://localhost:8765/`: play from the opening breath-hold through all six chapters and the ending
+- `http://localhost:8765/hangar.html?unlock=all`: browse the full Hangar catalogue
+
+## Deploy it
+The included `render.yaml` deploys the repository root as a **Render Static Site**. Render runs `node check.mjs`
+to validate the content and assets, publishes the root without a build step, and redeploys when the connected
+branch is updated. In Render, choose **New → Blueprint**, connect this repository, and select the `main` branch.
 
 ## Build it
 Open this folder in Cursor and follow **[RUNBOOK.md](RUNBOOK.md) §6**: five paste-ready prompts (A → E), each with a
