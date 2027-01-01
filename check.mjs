@@ -5,6 +5,7 @@ import { readFileSync, existsSync, statSync } from 'node:fs';
 import { ARTIFACTS } from './data/artifacts.mjs';
 
 const { CONTENT: C } = await import('./content.js');
+const { ARCHIVE } = await import('./data/archive.js');
 const M = JSON.parse(readFileSync('data/missions.json', 'utf8'));
 const VERBS = ['drag', 'balance', 'focus', 'morse'];
 const ICONS = ['card', 'bag', 'hose', 'tape', 'map', 'clamp', 'drill'];
@@ -75,8 +76,42 @@ check(C.salvageMap.summary.includes(`${tries} tries`) && C.salvageMap.summary.in
 
 C.finale.rows.forEach((r, i) => { const y = +(r.real.match(/^(\d{4})/) || [])[1]; if (y > 2026 && y < 2150) check(r.projected && r.basis, `finale row ${i}: "${r.real.slice(0, 40)}" needs projected:true + basis`); });
 
-// 5. finale shape
+// 4a. the intro: it must establish her, the wall and SARATHI, and hand the player exactly one action
+const I = C.intro;
+check(I && Array.isArray(I.beats) && I.beats.length >= 8, 'intro: needs at least 8 beats');
+check(I?.beats.every(b => typeof b.text === 'string' && b.text.trim().length > 3), 'intro: every beat needs text');  // short beats are the point: "Eleven minutes."
+check(I?.beats.filter(b => b.cta).length === 1, 'intro: exactly one cta beat (switching SARATHI off)');
+check(I?.beats.some(b => b.sarathi), 'intro: SARATHI must speak before the storm, or its survival reads as random');
+check(C.companion?.wake?.cta, 'companion: needs wake.cta — the player turns it back on in the prologue');
+
+// 4b. SARATHI: every relived scene needs a reason to surface, and no cue may point at a scene that isn't there
+const S = C.companion;
+check(S && S.name && S.unit && Array.isArray(S.boot) && S.lessons > 0 && S.lessonOne, 'companion: block is incomplete');
+const parts = { opener: C.opener, ...Object.fromEntries(C.crises.map(c => [c.id, c])), finale: C.finale };
+for (const [k, part] of Object.entries(parts)) (part.relive || []).forEach((r, i) => {
+  const cue = S.cues?.[`${k}:${i}`];
+  check(cue && typeof cue.line === 'string' && cue.line.length > 15, `companion: no cue for relive ${k}:${i} — every memory needs a reason to surface`);
+  check(cue && cue.lesson >= 1 && cue.lesson <= S.lessons, `companion cue ${k}:${i}: lesson ${cue?.lesson} outside 1..${S.lessons}`);
+});
+for (const k of Object.keys(S.cues || {})) { const [pt, i] = k.split(':'); check(parts[pt]?.relive?.[+i], `companion cue "${k}": no such relive scene`); }
+
+// 5. the Lunar Library archive: unique ids, every `with` resolves to a real unlock id, sourced, no photos
+const { PROGRESS } = await import('./lib/progress.js');
+const known = new Set(PROGRESS.entries(C, M).map(e => e.id));
+const aIds = new Set();
+for (const e of ARCHIVE) {
+  const n = `archive "${e.id}"`;
+  check(!aIds.has(e.id), `${n}: duplicate id`); aIds.add(e.id);
+  for (const k of ['title', 'text', 'why', 'with', 'org']) check(typeof e[k] === 'string' && e[k].length > 2, `${n}: missing ${k}`);
+  check(known.has(e.with), `${n}: with "${e.with}" is not a real unlock id`);
+  check(Array.isArray(e.sources) && e.sources.length, `${n}: no sources`);
+  check(!e.img, `${n}: the library has no photographs`);
+  future(e, n);
+}
+check(ARCHIVE.length >= 24, `archive is thin: ${ARCHIVE.length} events`);
+
+// 6. finale shape
 for (const k of ['reply', 'relive', 'rows', 'plaque', 'choice', 'closing', 'last', 'sources']) check(C.finale[k] != null, `finale: missing ${k}`);
 
 if (bad.length) { console.error(`✗ ${bad.length} problem(s):\n- ` + bad.join('\n- ')); process.exit(1); }
-console.log(`✓ content.js ok · ${C.crises.length} chapters · ${[C.opener, ...C.crises, C.finale].reduce((a, p) => a + (p.relive?.length || 0), 0)} relive scenes · ${tries} Moon-bound missions (${fails} failed)`);
+console.log(`✓ content.js ok · ${C.intro.beats.length}-beat intro · ${C.crises.length} chapters · ${ARCHIVE.length} library events · ${Object.keys(C.companion.cues).length} SARATHI cues · ${[C.opener, ...C.crises, C.finale].reduce((a, p) => a + (p.relive?.length || 0), 0)} relive scenes · ${tries} Moon-bound missions (${fails} failed)`);
