@@ -7,7 +7,7 @@ import {
 	Loader,
 	LinearSRGBColorSpace,
 	SRGBColorSpace
-} from 'three';
+} from '../../three.module.min.js'; // patched: bare 'three' -> relative path so the site needs no importmap (CSP script-src 'self')
 
 const _taskCache = new WeakMap();
 

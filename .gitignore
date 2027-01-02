@@ -3,3 +3,4 @@
 .lavish/
 node_modules/
 *.log
+dist/

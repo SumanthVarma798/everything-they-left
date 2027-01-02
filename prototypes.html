@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+<meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -64,7 +65,7 @@
     main.innerHTML = `<div class="stage-wrap"><canvas id="c"></canvas></div><div class="row" id="wps"></div>
       <p class="note">Each button flies the camera to a crisis waypoint from content.js. ?speed=4 fast-forwards.</p>`;
     const { createStage } = await import('./lib/stage3d.js');
-    const stage = createStage($('#c'), { moon: 'assets/textures/moon_4k.jpg', earth: 'assets/textures/earth_day.jpg', stars: 'assets/textures/stars_milky_way.jpg' });
+    const stage = createStage($('#c'), { moon: 'assets/textures/moon_4k.webp', earth: 'assets/textures/earth_day.webp', stars: 'assets/textures/stars_milky_way.webp' });
     if (!stage) { $('.stage-wrap').innerHTML = '<div class="fallback"></div>'; log('WebGL unavailable: kill switch → still image.'); }
     else {
       const WPS = [['Title', { lat: 10, lon: -35, alt: 3.4, sunLon: 60 }], ...CONTENT.crises.map(c => [c.name, c.waypoint])];
@@ -92,7 +93,7 @@
 
   } else if (cur === 'map') {
     const missions = await (await fetch('data/missions.json')).json();
-    mountSalvageMap(main, { ...CONTENT.salvageMap, missions, moonTexture: 'assets/textures/moon_2k.jpg', earthTexture: 'assets/textures/earth_day.jpg', onDone: () => log('Lifted into the visor view: salvage sites lit.') });
+    mountSalvageMap(main, { ...CONTENT.salvageMap, missions, moonTexture: 'assets/textures/moon_2k.webp', earthTexture: 'assets/textures/earth_day.webp', onDone: () => log('Lifted into the visor view: salvage sites lit.') });
 
   } else {
     // A crisis inside the visor: world still + HUD + the timed interaction in the lower third.

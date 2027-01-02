@@ -5,36 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <title>Everything They Left — Hangar</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,800;1,400&family=Barlow+Condensed:wght@500;600;700&family=Caveat:wght@500;700&display=swap">
+<link rel="stylesheet" href="lib/fonts.css">
 <link rel="stylesheet" href="lib/game.css">
 <link rel="stylesheet" href="lib/era.css">
 <link rel="stylesheet" href="lib/hangar.css">
-<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
 </head>
 <body>
-<script>if (new URLSearchParams(location.search).has('debug')) document.body.classList.add('debug');</script>
 <div id="game-stub" class="hangar-stub" data-name="game-stub" aria-hidden="true"></div>
 <div id="app"></div>
-<script type="module">
-  import { CONTENT } from './content.js';
-  import { mountHangar, mountPause } from './lib/hangar.js';
-
-  const q = new URLSearchParams(location.search);
-  const root = document.getElementById('app');
-  const missions = await fetch('data/missions.json').then(r => r.json());
-  const opts = { content: CONTENT, missions };
-
-  if (q.get('pause') === '1') {
-    mountPause(root, {
-      ...opts,
-      onResume() {
-        document.getElementById('game-stub').classList.add('is-live');
-      },
-    });
-  } else {
-    mountHangar(root, { ...opts, filter: q.get('kind') || 'all' });
-  }
-</script>
+<script type="module" src="lib/hangar-page.js"></script>
 </body>
 </html>

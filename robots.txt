@@ -1,0 +1,3 @@
+# Everything They Left — a story game. Everything here is meant to be read.
+User-agent: *
+Allow: /

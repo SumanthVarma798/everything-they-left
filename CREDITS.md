@@ -61,9 +61,9 @@ Clips play their first 5 s by default; add `audioStart: <seconds>` to a relive e
 
 | File | Source | Licence |
 |---|---|---|
-| textures/moon_4k.jpg | Solar System Scope `8k_moon.jpg`, resized to 4096×2048 | CC BY 4.0 — "Textures © Solar System Scope (solarsystemscope.com)" |
-| textures/moon_2k.jpg | Solar System Scope `2k_moon.jpg` (from artemis3-dashboard), phone fallback | CC BY 4.0, as above |
-| textures/earth_day.jpg, stars_milky_way.jpg | Solar System Scope (from artemis3-dashboard) | CC BY 4.0, as above |
+| textures/moon_4k.webp | Solar System Scope `8k_moon.jpg`, resized to 4096×2048, re-encoded as WebP | CC BY 4.0 — "Textures © Solar System Scope (solarsystemscope.com)" |
+| textures/moon_2k.webp | Solar System Scope `2k_moon.jpg` (from artemis3-dashboard), phone fallback, re-encoded as WebP | CC BY 4.0, as above |
+| textures/earth_day.webp, stars_milky_way.webp | Solar System Scope (from artemis3-dashboard), re-encoded as WebP | CC BY 4.0, as above |
 | models/jupiter-c, mercury-redstone-3, mercury-atlas-6, saturn-v, space-shuttle, apollo-lm, clementine, lro | [NASA 3D Resources](https://github.com/nasa/NASA-3D-Resources); exact source and hashes in each folder | [NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/) |
 | models/raptor-3 | “SpaceX Starship Raptor 3 engine” by [VoitAa](https://sketchfab.com/VoitAa), optimized and converted to GLB; details in `license.txt` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | models/be-4 | “Blue Origin BE-4” by [MartianDays](https://sketchfab.com/MartianDays), optimized and converted to GLB; details in `license.txt` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -81,4 +81,4 @@ The NASA SVS CGI Moon Kit (LROC colour + LOLA elevation, svs.gsfc.nasa.gov/4720)
 Fiction (v4): Bhoomi, Chandrika Devi and their family, Shackleton Outpost 7, the 2150 solar storm and the rescue. Every mission, object, date and number is real and sourced in content.js.
 
 ## Fonts
-Spectral, Barlow Condensed, Caveat — Google Fonts, SIL Open Font License.
+Spectral, Barlow Condensed, Caveat — SIL Open Font License 1.1. Self-hosted in `assets/fonts/` (latin subset, as served by Google Fonts) and declared in `lib/fonts.css`; the site makes no request to Google.

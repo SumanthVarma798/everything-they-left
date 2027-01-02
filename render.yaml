@@ -2,18 +2,57 @@ services:
   - type: web
     name: everything-they-left
     runtime: static
-    buildCommand: node check.mjs
-    staticPublishPath: .
+    # check.mjs validates the content and assets; scripts/build.mjs assembles the publish set.
+    buildCommand: node check.mjs && node scripts/build.mjs
+    # Only dist/ is published. The repo root holds docs, dev pages and build scripts that must not ship.
+    staticPublishPath: dist
     headers:
+      # ── Security ──────────────────────────────────────────────────────────
+      # No third-party origins at all: fonts are self-hosted (lib/fonts.css), three.js is vendored,
+      # and there are no inline scripts, so script-src stays 'self' plus two narrow allowances the
+      # Hangar's 3D viewer needs:
+      #   'wasm-unsafe-eval' — the Draco decoder is WebAssembly (not JS eval).
+      #   connect-src blob:  — GLTFLoader fetches the textures embedded in a .glb from blob: URLs.
+      # 'unsafe-inline' on style-src is required by the inline <style> in index.html and by the
+      # style="" attributes that lib/hud.js, lib/interactions.js and lib/archive-map.js inject.
+      - path: /*
+        name: Content-Security-Policy
+        value: "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; media-src 'self'; connect-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
       - path: /*
         name: X-Content-Type-Options
-        value: nosniff
+        value: "nosniff"
       - path: /*
         name: X-Frame-Options
-        value: SAMEORIGIN
+        value: "SAMEORIGIN"
       - path: /*
         name: Referrer-Policy
-        value: strict-origin-when-cross-origin
+        value: "strict-origin-when-cross-origin"
       - path: /*
         name: Permissions-Policy
-        value: camera=(), microphone=(), geolocation=()
+        value: "camera=(), microphone=(), geolocation=()"
+      # ── Caching ───────────────────────────────────────────────────────────
+      # Render's default is `public, max-age=0, s-maxage=300` on every file: no browser caching and a
+      # 5-minute CDN TTL. These rules keep HTML revalidated, let the CDN hold code for a day, and let
+      # browsers keep the heavy, rarely-changing bytes.
+      # vendor/ is pinned (three.js r170, rough.js 4.6.6), so a one-year immutable cache is safe.
+      - path: /vendor/*
+        name: Cache-Control
+        value: "public, max-age=31536000, immutable"
+      # assets/ is 7 days: long enough to matter, short enough that swapping an image under the same
+      # filename is not stuck in a returning visitor's cache for a year.
+      - path: /assets/*
+        name: Cache-Control
+        value: "public, max-age=604800, immutable"
+      # Code and data change on deploy and are not content-hashed (only engine.js/game.css carry ?v=).
+      - path: /lib/*
+        name: Cache-Control
+        value: "public, max-age=3600, s-maxage=86400"
+      - path: /data/*
+        name: Cache-Control
+        value: "public, max-age=3600, s-maxage=86400"
+      - path: /content.js
+        name: Cache-Control
+        value: "public, max-age=3600, s-maxage=86400"
+      - path: /*.html
+        name: Cache-Control
+        value: "public, max-age=0, must-revalidate"

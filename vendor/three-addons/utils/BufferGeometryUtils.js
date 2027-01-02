@@ -9,7 +9,7 @@ import {
 	TriangleStripDrawMode,
 	TrianglesDrawMode,
 	Vector3,
-} from 'three';
+} from '../../three.module.min.js'; // patched: bare 'three' -> relative path so the site needs no importmap (CSP script-src 'self')
 
 function computeMikkTSpaceTangents( geometry, MikkTSpace, negateSign = true ) {
 

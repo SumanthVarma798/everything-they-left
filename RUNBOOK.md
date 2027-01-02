@@ -330,7 +330,7 @@ setObjective. Also PROGRESS.unlock(ids.fix(chapter.id)) on the win. Start with t
 Camera: on each chapter's first beat call stage.flyTo(chapter.waypoint, 3) (snap on deep links). Audio: unlock on
 the title hold; relive beats with `audio` play the first 5 s (new Audio). After chapter 4's payoff insert the map
 beat: mountSalvageMap(#cut, {...CONTENT.salvageMap, missions from data/missions.json, moonTexture:
-'assets/textures/moon_2k.jpg', earthTexture: 'assets/textures/earth_day.jpg'}). Epilogue: reply lines, montage
+'assets/textures/moon_2k.webp', earthTexture: 'assets/textures/earth_day.webp'}). Epilogue: reply lines, montage
 (finale.relive, 4 s each, auto), impossible-things page (finale.rows, paper style), plaque (etched card),
 choice, closing + last, then credits (memorial + every sources[] link + CREDITS.md media credits).
 Unlocks: on the map beat PROGRESS.unlock(ids.screen('map')) and, as the year scrub passes each beat,
@@ -455,7 +455,7 @@ PHASE 2 · FINISH THE STORY (Prompt D's scope, if not already done)
 Camera: stage.flyTo(chapter.waypoint, 3) on each chapter's first beat; snap on deep links.
 Audio: unlocked by the title hold; relive beats with `audio` play the first 5 s; never autoplay anywhere else.
 After chapter 4's payoff: the salvage map beat via mountSalvageMap(#cut, {...CONTENT.salvageMap, missions from
-data/missions.json, moonTexture 'assets/textures/moon_2k.jpg', earthTexture 'assets/textures/earth_day.jpg'}).
+data/missions.json, moonTexture 'assets/textures/moon_2k.webp', earthTexture 'assets/textures/earth_day.webp'}).
 Epilogue: reply → montage (finale.relive, 4 s each) → impossible-things page (finale.rows) → plaque →
 CONTENT.companion.lessonOne → choice → closing + last → credits (memorial, every sources[] link, CREDITS.md).
 Unlocks (lib/progress.js, import { PROGRESS, ids }): alarm → ids.chapter(c.id) · finds → ids.find(c.id,i) ·

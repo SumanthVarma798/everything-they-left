@@ -83,7 +83,7 @@ input[type=range] { width: 100%; accent-color: var(--accent2); }
 
 /* ── Attempt Map ── */
 .amap { display: grid; gap: 12px; }
-.amap-svg { width: 100%; height: auto; display: block; background: #02040a url('../assets/textures/stars_milky_way.jpg') center / cover; border-radius: 12px; }
+.amap-svg { width: 100%; height: auto; display: block; background: #02040a url('../assets/textures/stars_milky_way.webp') center / cover; border-radius: 12px; }
 .amap .arc path { fill: none; stroke-width: 1.3; stroke-dasharray: 100; stroke-dashoffset: 100; opacity: 0; transition: stroke-dashoffset .9s ease-out, opacity .3s; }
 .amap .arc.lf path { stroke-dasharray: 14 100; }
 .amap .arc.on path { stroke-dashoffset: 0; opacity: .75; }

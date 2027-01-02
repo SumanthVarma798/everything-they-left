@@ -86,7 +86,7 @@ export const ARTIFACTS = [
 function nasaModel(folder, sourceBytes, title, alt) {
   return {
     status: 'ready', format: 'glb', src: `assets/models/${folder}/model.glb`,
-    poster: `assets/models/${folder}/poster.png`, bytes: sourceBytes, sourceBytes, title, alt,
+    poster: `assets/models/${folder}/poster.webp`, bytes: sourceBytes, sourceBytes, title, alt,
     credit: 'NASA 3D Resources',
     source: `https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/${encodeURIComponent(title)}`,
     rights: 'NASA media usage guidelines',
